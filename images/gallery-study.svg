@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900" role="img" aria-label="学习桌面插画">
+  <defs>
+    <linearGradient id="room" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ded7c9"/>
+      <stop offset="1" stop-color="#c9bfae"/>
+    </linearGradient>
+    <linearGradient id="desk" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a18465"/>
+      <stop offset="1" stop-color="#7e654b"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2c3831"/>
+      <stop offset="1" stop-color="#1e2822"/>
+    </linearGradient>
+    <filter id="lamp">
+      <feGaussianBlur stdDeviation="28"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="900" fill="url(#room)"/>
+  <path d="M0 660h1200v240H0Z" fill="url(#desk)"/>
+  <path d="M0 660h1200" stroke="#b6a186" stroke-width="4" opacity=".5"/>
+  <circle cx="880" cy="320" r="230" fill="#f1dfba" opacity=".4" filter="url(#lamp)"/>
+
+  <g transform="translate(250 250)">
+    <rect x="0" y="0" width="480" height="320" rx="12" fill="#3d463e"/>
+    <rect x="18" y="18" width="444" height="272" rx="5" fill="url(#screen)"/>
+    <g font-family="Consolas, monospace" fill="#a9c09f">
+      <text x="42" y="62" font-size="18" opacity=".65">// study log</text>
+      <text x="42" y="102" font-size="20">while (curious) {</text>
+      <text x="65" y="137" font-size="20">learn();</text>
+      <text x="65" y="172" font-size="20">practice();</text>
+      <text x="42" y="207" font-size="20">}</text>
+    </g>
+    <rect x="42" y="237" width="13" height="20" fill="#d5b98b">
+      <animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/>
+    </rect>
+    <path d="M170 320h140l24 42H146Z" fill="#4c5449"/>
+    <rect x="134" y="362" width="212" height="12" rx="6" fill="#5b6256"/>
+  </g>
+
+  <g transform="translate(800 270)">
+    <path d="M70 0v110" stroke="#5d6358" stroke-width="7"/>
+    <path d="M30 110h80l-38 42H70Z" fill="#556052"/>
+    <circle cx="70" cy="100" r="34" fill="#e8d2a6" opacity=".85"/>
+    <rect x="8" y="170" width="124" height="16" rx="8" fill="#6b5a47"/>
+  </g>
+
+  <g transform="translate(120 490)">
+    <rect x="0" y="100" width="94" height="164" rx="6" fill="#7c8d76"/>
+    <rect x="10" y="84" width="94" height="164" rx="6" fill="#c7b091"/>
+    <rect x="20" y="68" width="94" height="164" rx="6" fill="#8d9a83"/>
+    <g stroke="#efe8d9" stroke-width="2" opacity=".55">
+      <path d="M45 92v122M45 120h45M45 148h45M45 176h45"/>
+    </g>
+  </g>
+
+  <g transform="translate(900 575)">
+    <ellipse cx="45" cy="105" rx="52" ry="12" fill="#5f5142" opacity=".25"/>
+    <path d="M14 36h62v58a22 22 0 0 1-22 22H36a22 22 0 0 1-22-22Z" fill="#e8e0d0"/>
+    <path d="M76 48c28-8 38 12 30 29-6 13-19 17-30 13" fill="none" stroke="#e8e0d0" stroke-width="11"/>
+    <ellipse cx="45" cy="36" rx="31" ry="9" fill="#b9a88d"/>
+    <path d="M30 22c6-17 24-20 33-4" stroke="#d8d0bf" stroke-width="3" fill="none" opacity=".65"/>
+  </g>
+
+  <g transform="translate(690 560)">
+    <rect x="0" y="40" width="170" height="14" rx="5" fill="#594d3e"/>
+    <rect x="16" y="0" width="138" height="40" rx="5" fill="#d8c7ab"/>
+    <path d="M30 14h110M30 26h80" stroke="#8b7b63" stroke-width="3" stroke-linecap="round" opacity=".65"/>
+  </g>
+
+  <g fill="#4d584c" font-family="Georgia, serif">
+    <text x="72" y="112" font-size="27" letter-spacing="9">DESK DIARY</text>
+    <text x="72" y="154" font-size="15" letter-spacing="4" opacity=".6">READ · THINK · MAKE</text>
+  </g>
+  <path d="M1050 900v-250M1120 900V700M970 900V740" stroke="#64745f" stroke-width="3" opacity=".3"/>
+</svg>
