@@ -2,6 +2,10 @@
 
 一个使用 Vue 3 + Vite + Vue Router 搭建的纯前端个人主页，部署后可以直接通过 GitHub Pages 访问。
 
+**在线地址：** https://dgh-cs.github.io/ding-guanghao-homepage/
+
+**源码仓库：** https://github.com/dgh-cs/ding-guanghao-homepage
+
 ## 技术栈
 
 - Vue 3（全部使用 `<script setup>` 组合式 API）
@@ -36,7 +40,6 @@
 │   ├── App.vue
 │   ├── main.js
 │   └── style.css
-├── .github/workflows/deploy.yml
 ├── index.html
 ├── package.json
 └── vite.config.js
@@ -64,24 +67,49 @@ npm run preview
 
 ## 部署到 GitHub Pages
 
-### 方式一：使用自带的 GitHub Actions（推荐）
+当前仓库已通过 `gh-pages` 方式部署：
 
-1. 在 GitHub 新建一个仓库，把本项目所有文件推送到 `main` 分支。
-2. 打开仓库的 **Settings → Pages**。
-3. 在 **Build and deployment → Source** 中选择 **GitHub Actions**。
-4. 打开仓库的 **Actions** 页面，等待 `Deploy to GitHub Pages` 运行完成。
-5. 访问 `https://你的用户名.github.io/仓库名/`。
+- 仓库：`dgh-cs/ding-guanghao-homepage`
+- Pages 分支：`gh-pages`
+- 访问地址：https://dgh-cs.github.io/ding-guanghao-homepage/
 
-`vite.config.js` 中的 `base: './'` 使用相对路径，所以仓库叫什么名字都可以，不需要再改配置。
+### 以后更新网站
 
-### 方式二：手动发布 dist
+修改代码并保存后，执行：
+
+```bash
+npm run deploy
+```
+
+它会自动重新打包，并把 `dist` 推送到 `gh-pages` 分支。等待 1～3 分钟，按 `Ctrl + F5` 强制刷新网页即可看到更新。
+
+### 第一次手动部署时的设置
+
+1. 安装依赖：
+
+```bash
+npm install
+```
+
+2. 打包并发布：
 
 ```bash
 npm run build
 npx gh-pages -d dist
 ```
 
-然后到 **Settings → Pages**，把 **Source** 设为 **Deploy from a branch**，分支选择 `gh-pages`，目录选择 `/ (root)`，保存后等待几十秒即可。
+3. 打开仓库 **Settings → Pages**。
+4. **Source** 选择 **Deploy from a branch**。
+5. 分支选 `gh-pages`，目录选 `/ (root)`，点击 **Save**。
+6. 等待页面顶部出现部署成功的提示，再访问网址。
+
+`vite.config.js` 中已设置：
+
+```js
+base: '/ding-guanghao-homepage/'
+```
+
+它必须和 GitHub 仓库名一致，否则 JS、CSS 和图片会 404，页面会空白。
 
 ## 需要自己替换的内容
 
